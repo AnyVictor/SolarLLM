@@ -4,7 +4,7 @@
 |  | Description |
 | --- | --- |
 | **1** | I'm Sophia (CODE student) and i want to use SolarLLM for a class assignment (a presentation on cyber security in the AI age) and I don't want to spend money on Claude and the Langdock servers are down :( **EARS requirements：While a user is signed in as a CODE student, SolarLLM shall provide access free of charge.**| 
-| **2** | As a student, I want my prompts to remain strictly within the university's network, so that I use an LLM without risking intellectual property leaks. **EARS requirements：(a) SolarLLM shall process and store all prompts only on servers inside the CODE network. (b) If a user opens the app outside the CODE network, then SolarLLM shall block access and display a notification.**|
+| **2** | As a student, I want to use an LLM hosted on the university's own servers, so that my prompts and data are not stored by US-based AI providers. **EARS requirements：(a) When a student submits a prompt, SolarLLM shall generate the response using the locally hosted model without sending the prompt to any external provider. (b) If the local model is unavailable, then SolarLLM shall display an error message and shall not forward the prompt to an external provider.**|
 | **3** | As a student user, I want to be notified when solar power exceeds the target so I can get a response from the LLM. **EARS requirements：When the stored solar energy exceeds the threshold, the server shall send the user a banner notification that their queued messages are being processed.**|
 
 
