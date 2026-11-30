@@ -1,5 +1,17 @@
 # Solar LLM
 
+## User Story and EARS Requirements
+|  | Description |
+| --- | --- |
+| **1** | I'm Sophia (CODE student) and i want to use SolarLLM for a class assignment (a presentation on cyber security in the AI age) and I don't want to spend money on Claude and the Langdock servers are down :( **EARS requirements：While a user is signed in as a CODE student, SolarLLM shall provide access free of charge.**| 
+| **2** | As a student, I want my prompts to remain strictly within the university's network, so that I use an LLM without risking intellectual property leaks. **EARS requirements：(a) SolarLLM shall process and store all prompts only on servers inside the CODE network. (b) If a user opens the app outside the CODE network, then SolarLLM shall block access and display a notification.**|
+| **3** | As a student user, I want to be notified when solar power exceeds the target so I can get a response from the LLM. **EARS requirements：When the stored solar energy exceeds the threshold, the server shall send the user a banner notification that their queued messages are being processed.**|
+
+
+
+
+
+
 ## Description
 
 SolarLLM is a small student project: a free chatbot for students at CODE University. It runs open-weights models (for example Llama, Mistral, or Qwen) on our own GPU server, so there are no API costs. The server is powered by the solar panel on campus, which means it is not always available and will not be as fast as commercial services. When there isn't enough power, requests wait in a queue until there is. We want to find out how far a setup like this can go, and whether it can offer students cheaper and more accessible AI.
